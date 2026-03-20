@@ -1,6 +1,6 @@
-import Navbar from "@/components/Navbar";
+import Navbar from "@/components/home/Navbar";
 import ContatoHero from "@/components/contato/ContatoHero";
-import Footer from "@/components/Footer";
+import Footer from "@/components/home/Footer";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {

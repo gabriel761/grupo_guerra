@@ -1,11 +1,11 @@
-import Navbar from "@/components/Navbar";
-import Hero from "@/components/Hero";
-import CertificationCards from "@/components/CertificationCards";
-import AboutSection from "@/components/AboutSection";
-import ClientsSection from "@/components/ClientsSection";
-import ServicesSection from "@/components/ServicesSection";
-import ContactCTA from "@/components/ContactCTA";
-import Footer from "@/components/Footer";
+import Navbar from "@/components/home/Navbar";
+import Hero from "@/components/home/Hero/Hero";
+import CertificationCards from "@/components/home/CertificationCards";
+import AboutSection from "@/components/home/AboutSection";
+import ClientsSection from "@/components/home/ClientsSection";
+import ServicesSection from "@/components/home/ServicesSection";
+import ContactCTA from "@/components/home/ContactCTA";
+import Footer from "@/components/home/Footer";
 
 export default function Home() {
   return (

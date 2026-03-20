@@ -1,8 +1,8 @@
-import Navbar from "@/components/Navbar";
+import Navbar from "@/components/home/Navbar";
 import SobreHero from "@/components/sobre/SobreHero";
 import SobreServiceTabs from "@/components/sobre/SobreServiceTabs";
-import ContactCTA from "@/components/ContactCTA";
-import Footer from "@/components/Footer";
+import ContactCTA from "@/components/home/ContactCTA";
+import Footer from "@/components/home/Footer";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {

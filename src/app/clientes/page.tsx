@@ -1,8 +1,8 @@
-import Navbar from "@/components/Navbar";
-import ClientsSection from "@/components/ClientsSection";
+import Navbar from "@/components/home/Navbar";
+import ClientsSection from "@/components/home/ClientsSection";
 import PhotoGallery from "@/components/clientes/PhotoGallery";
-import ContactCTA from "@/components/ContactCTA";
-import Footer from "@/components/Footer";
+import ContactCTA from "@/components/home/ContactCTA";
+import Footer from "@/components/home/Footer";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {

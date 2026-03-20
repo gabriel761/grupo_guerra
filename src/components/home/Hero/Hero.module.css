@@ -1,0 +1,83 @@
+.seaAndSkyBackground {
+    z-index: 1;
+    animation: slide-in-right 500ms normal both;
+}
+
+.backGrid {
+    position: absolute;
+    z-index: 2;
+    height: 90%;
+    width: 90%;
+    right: -35;
+    top: 100;
+    animation: slide-in-bottom 500ms normal both;
+}
+
+.bottomGrid {
+    position: absolute;
+    z-index: 2;
+    height: 70%;
+    width: 70%;
+    bottom: 25;
+    right: 0;
+    animation: scale-in 500ms normal both;
+    animation-delay: 200ms;
+}
+
+.boatGrid {
+    position: absolute;
+    z-index: 4;
+    width: 100%;
+    height: 100%;
+    animation: slide-in-right 500ms normal both;
+    animation-delay: 300ms;
+}
+
+.boat {
+    position: absolute;
+    z-index: 3;
+    width: 100%;
+    height: 100%;
+    animation: slide-in-right 500ms normal both;
+    animation-delay: 400ms;
+}
+
+@keyframes slide-in-right {
+    0% {
+        opacity: 0;
+        transform: translate(150px, 0);
+
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate(0, 0);
+    }
+}
+
+@keyframes slide-in-bottom {
+    0% {
+        opacity: 0;
+        transform: translate(0, -150px);
+        animation-timing-function: ease-out;
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate(0, 0);
+    }
+}
+
+
+@keyframes scale-in {
+    0% {
+        opacity: 0;
+        transform: scale(0.1);
+        animation-timing-function: ease-out;
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
